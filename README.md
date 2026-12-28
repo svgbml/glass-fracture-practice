@@ -44,7 +44,7 @@ Alles gebeurt op je eigen apparaat; ook je resultaten blijven daar. Het programm
 
 - [SWGMAT: Glass Fractures (2004)](https://www.nist.gov/document/glassfracturespdf), voor de volgorde, de 4R-regel, de kegel en hittebreuken
 - [FBI: Fractography of Brittle Materials, GEO-510-06 (2025)](https://fbilabqsd.fbi.gov/file-repository/trace-evidence/geo-510-06-fractography-of-brittle-materials.pdf), voor de beginkant van breuken, een schuin schot, verspringende breuken en de beperkingen
-- [NFI: Vakbijlage Forensisch Glasonderzoek (2026)](https://www.forensischinstituut.nl/sites/default/files/bijlage/2026-03/Vakbijlage-Glasonderzoek_v2-mrt2026.pdf), voor de Nederlandse termen
+- [NFI: Vakbijlage Forensisch Glasonderzoek (2026)](https://www.forensischinstituut.nl/vakbijlage/glasonderzoek), voor de Nederlandse termen
 - [Mahidol University: Glass Evidence (2020)](https://physics.sc.mahidol.ac.th/downloads/scpy451_2563/glass%20evidence_63.pdf), voor de lijnen op concentrische breuken
 
 ## Voor ontwikkelaars

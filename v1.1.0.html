@@ -1,0 +1,1298 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src https://raw.githubusercontent.com/svgbml/glass-fracture-practice/program/; form-action 'none'; base-uri 'none'">
+<title>Glasbreuk Oefenen</title>
+<link rel="icon" href="data:,">
+<style>
+/* A Dutch window: a frame in canal green, a pane of greenish float glass and a white sill with the questions. */
+@font-face { font-family:Familjen; src:url(data:font/woff2;base64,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) format('woff2'); font-weight:400 700; font-display:swap }
+:root { color-scheme:light dark;
+  --wall:light-dark(#dfe3e6,#1a1d21); --frame:light-dark(#17382f,#2a5a4c); --frame-ink:#eef6f2; --sill:light-dark(#fff,#262b30); --lip:light-dark(#b9c0c5,#0f1114);
+  --glass:light-dark(#d3e9e1,#0b1a18); --crack:light-dark(#0d2822,#c9f0e2); --glint:light-dark(#fff,#2f5f54); --hole:light-dark(#46545a,#000); --crush:light-dark(#fff,#f2fffa);
+  --edge:light-dark(#6fb9a0,#2c7a64); --rib:light-dark(#0c4636,#c6f5e4); --rib-light:light-dark(#c9efe1,#145241);
+  --ink:light-dark(#1c2529,#e9edef); --dim:light-dark(#55626a,#a8b4bb); --rule:light-dark(#ccd3d7,#434b52); --wash:light-dark(#e6f1ed,#2f3f3b);
+  --act:light-dark(#17382f,#a9e0cc); --act-ink:light-dark(#fff,#0c211b); --wax:light-dark(#c4200f,#ff8a75);
+  --good:light-dark(#0c6a42,#7fdcab); --bad:light-dark(#b3202c,#ff9f9c);
+  --a:light-dark(#c4200f,#ff8a75); --b:light-dark(#1b49b8,#8fb4ff); --c:light-dark(#8a4d00,#f3bd62); --d:light-dark(#7a2596,#dd9df2) }
+:root[data-theme=light] { color-scheme:light }
+:root[data-theme=dark] { color-scheme:dark }
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { margin:0; min-height:100dvh; display:flex; flex-direction:column; background:var(--wall); color:var(--ink); font:400 1.0625rem/1.45 Familjen,"Segoe UI",system-ui,sans-serif }
+h1, h2, h3, p, ul, figure { margin:0 }
+h1 { font-size:1.5rem; font-weight:700; letter-spacing:-.015em; line-height:1.1 }
+h2 { font-size:1.25rem; font-weight:650; line-height:1.2 }
+h3 { font-size:1.0625rem; font-weight:650 }
+a { color:inherit }
+button, select, input[type=text] { font:inherit; min-height:44px; padding:.3rem .9rem; border:1px solid var(--dim); border-radius:2px; background:var(--sill); color:var(--ink) }
+button, select { cursor:pointer }
+button:hover:not(:disabled) { background:var(--wash) }
+button:disabled { cursor:default }
+.act { background:var(--act); color:var(--act-ink); border-color:var(--act); font-weight:650 }
+.act:hover:not(:disabled) { background:var(--frame); color:var(--frame-ink) }
+.act:disabled { opacity:.45 }
+:focus-visible { outline:3px solid var(--wax); outline-offset:2px }
+.row { display:flex; flex-wrap:wrap; gap:.5rem 1rem; align-items:center }
+.dim { color:var(--dim) }
+.good { color:var(--good); font-weight:650 }
+.bad { color:var(--bad); font-weight:650 }
+.check { display:flex; gap:.5rem; align-items:center; min-height:44px; cursor:pointer }
+.check input { width:1.2rem; height:1.2rem; accent-color:var(--act) }
+
+#update { display:flex; flex-wrap:wrap; gap:.5rem 1rem; align-items:center; padding:.5rem 1.5rem; background:var(--wash) }
+#update p { flex:1 1 18rem }
+header { display:flex; flex-wrap:wrap; gap:.5rem 1.5rem; align-items:center; padding:.7rem 1.5rem }
+nav { display:flex; gap:.2rem }
+nav button { border-color:transparent; background:transparent; padding:.3rem .8rem }
+nav button[aria-current=true] { background:var(--frame); color:var(--frame-ink); font-weight:650 }
+fieldset { border:0; margin:0; padding:0; display:flex; align-items:center; min-width:0 }
+legend { float:left; padding:0 .6rem 0 0; color:var(--dim) }
+fieldset label { position:relative; cursor:pointer }
+fieldset input { position:absolute; inset:0; opacity:0; width:100%; height:100%; margin:0; cursor:pointer }
+fieldset span { display:grid; place-content:center; min-width:44px; min-height:44px; border:1px solid var(--dim); margin-left:-1px; background:var(--sill) }
+fieldset input:checked + span { background:var(--act); color:var(--act-ink); border-color:var(--act); font-weight:650 }
+fieldset input:focus-visible + span { outline:3px solid var(--wax); outline-offset:2px; position:relative; z-index:1 }
+#codeForm { display:flex; gap:.5rem; align-items:center }
+#codeForm label { color:var(--dim) }
+#code { width:6.6rem; font-variant-numeric:tabular-nums }
+header .end { margin-left:auto; display:flex; gap:.4rem }
+
+main { flex:1; display:flex; flex-direction:column; min-height:0 }
+#window { display:flex; justify-content:center; gap:14px; margin:0 1.5rem; padding:14px 14px 0; background:var(--frame); color:var(--frame-ink); flex:1; min-height:0 }
+figure { display:flex; flex-direction:column; min-width:0; min-height:0 }
+#window svg { display:block; width:100%; height:auto; min-height:0 }
+#paneBox { width:min(100%,calc((100dvh - 25rem) * 1.714)) }
+.two #paneBox { flex:0 1 40% }
+.two #sideBox { flex:0 1 60%; justify-content:center }
+#pane { touch-action:none; cursor:crosshair; background:var(--glass) }
+#sideView { background:var(--sill) }
+figcaption { display:flex; justify-content:space-between; align-items:center; gap:1rem; min-height:44px }
+figcaption .check input { accent-color:var(--frame-ink) }
+
+#sill { position:relative; margin:0 .7rem; padding:1rem 1.2rem 1.2rem; background:var(--sill); border-bottom:7px solid var(--lip); display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem 2rem; margin-bottom:1rem }
+#task { display:grid; grid-template-columns:repeat(auto-fit,minmax(17rem,1fr)); gap:1rem 2rem; align-items:start }
+.cell { display:grid; gap:.55rem; justify-items:start; align-content:start }
+.wide { grid-column:1 / -1 }
+.cell p { max-width:44rem }
+.answers { display:flex; flex-wrap:wrap; gap:.4rem }
+.answers button { line-height:1.2 }
+[aria-pressed=true] { box-shadow:inset 0 0 0 2px var(--act); background:var(--wash); font-weight:650 }
+button.right { background:var(--good); color:light-dark(#fff,#0b2418); border-color:var(--good); font-weight:650 }
+button.wrong { background:var(--sill); color:var(--bad); border:2px solid var(--bad); text-decoration:line-through }
+.answers button:disabled:not(.right,.wrong) { color:var(--dim); border-color:var(--rule) }
+.pairs { display:grid; grid-template-columns:repeat(auto-fit,minmax(21rem,1fr)); gap:.8rem 2rem; width:100% }
+.pair { display:grid; gap:.35rem; justify-items:start; align-content:start }
+.facts { padding-left:1.1rem }
+#move { display:flex; flex-direction:column; align-items:flex-end; justify-content:flex-end; gap:.6rem; max-width:16rem }
+
+.glass { fill:var(--glass) }
+.crack, .glint, .rib, .ribLight, .hackle, .rim, .flank, .stop, .spot, .corner, .force path { fill:none; vector-effect:non-scaling-stroke }
+.crack { stroke:var(--crack); stroke-width:1.5px; stroke-linejoin:round }
+.glint { stroke:var(--glint); stroke-width:1.2px }
+.crack.faded { opacity:.35 }
+.crack.own0 { stroke:var(--a); stroke-width:2.2px } .crack.own1 { stroke:var(--b); stroke-width:2.2px } .crack.own2 { stroke:var(--c); stroke-width:2.2px } .crack.own3 { stroke:var(--d); stroke-width:2.2px }
+.crush { fill:var(--crush); stroke:var(--crack); stroke-width:.8px; vector-effect:non-scaling-stroke }
+.crater { fill:var(--crush); fill-opacity:.75; stroke:var(--crack); stroke-width:1px; vector-effect:non-scaling-stroke }
+.hole { fill:var(--hole); stroke:var(--crack); stroke-width:1px; vector-effect:non-scaling-stroke }
+.badge circle { fill:var(--sill); stroke:var(--ink); stroke-width:1.5px }
+.badge text { fill:var(--ink); font:700 18px Familjen,sans-serif; text-anchor:middle }
+.badge.own0 circle { stroke:var(--a) } .badge.own1 circle { stroke:var(--b) } .badge.own2 circle { stroke:var(--c) } .badge.own3 circle { stroke:var(--d) }
+.badge[class*=own] circle { stroke-width:4px }
+.badge.own0 text { fill:var(--a) } .badge.own1 text { fill:var(--b) } .badge.own2 text { fill:var(--c) } .badge.own3 text { fill:var(--d) }
+.stop { stroke:var(--wax); stroke-width:2.5px }
+.spot { stroke:var(--wax); stroke-width:4px }
+.loupe { pointer-events:none }
+.ring { fill:none; stroke:var(--frame); stroke-width:6px; vector-effect:non-scaling-stroke }
+.loupe use { stroke-width:2.4px }
+.edge, .cut { fill:var(--edge) }
+.rib { stroke:var(--rib); stroke-width:1.6px }
+.ribLight { stroke:var(--rib-light); stroke-width:2px }
+.hackle { stroke:var(--rib); stroke-width:1.1px }
+.foil { fill:var(--sill); stroke:var(--rib); stroke-width:1px }
+.rim { stroke:var(--rib); stroke-width:2.5px }
+.flank { stroke:var(--rib); stroke-width:1.6px }
+.side { fill:var(--ink); font:650 20px Familjen,sans-serif }
+.force path, .corner { stroke:var(--wax); stroke-width:3.5px }
+.force text { fill:var(--wax); font:650 20px Familjen,sans-serif }
+text.side { transform:translateX(10px) }
+
+dialog { border:0; border-radius:2px; border-top:14px solid var(--frame); padding:1.4rem 1.6rem; max-width:min(46rem,94vw); max-height:92dvh; color:var(--ink); background:var(--sill) }
+dialog::backdrop { background:rgba(10,20,18,.6) }
+dialog h3 { margin:1.2rem 0 .3rem }
+dialog ul { padding-left:1.2rem }
+dialog li { margin:.25rem 0 }
+dialog form { margin-top:1.2rem }
+dialog table { border-collapse:collapse; margin-bottom:.6rem }
+dialog th, dialog td { text-align:left; font-weight:400; padding:.3rem 1.2rem .3rem 0; border-bottom:1px solid var(--rule) }
+
+@media (max-width:899px) {
+  header { padding:.6rem 1rem; gap:.4rem .8rem }
+  header .end { order:-1 }
+  h1 { order:-2; flex:1; font-size:1.25rem }
+  nav { width:100% }
+  nav button { flex:1 }
+  #codeForm button { padding:.3rem .6rem }
+  #codeForm label { position:absolute; clip-path:inset(50%) }
+  #codeForm { margin-left:auto }
+  legend { padding-right:.4rem }
+  #code { width:5.8rem; padding:.3rem .5rem }
+  .side, .force text { font-size:32px }
+  #window, #window.two { flex:none; flex-direction:column; margin:0; padding:10px 10px 0; gap:4px }
+  #paneBox, .two #paneBox, .two #sideBox { width:100%; flex:none }
+  #sill { margin:0; grid-template-columns:minmax(0,1fr); padding:1rem; flex:1; align-content:start }
+  #move { align-items:stretch; max-width:none }
+  .pairs { grid-template-columns:minmax(0,1fr) }
+}
+</style>
+</head>
+<body>
+<div id="update" role="status" hidden>
+  <p id="updateText"></p>
+  <button type="button" id="updateInstall" class="act" data-t="updateInstall"></button>
+  <button type="button" id="updateLater" data-t="updateLater"></button>
+</div>
+<header>
+  <h1 data-t="app"></h1>
+  <nav id="modes">
+    <button type="button" data-mode="S" data-t="modeS"></button>
+    <button type="button" data-mode="E" data-t="modeE"></button>
+    <button type="button" data-mode="C" data-t="modeC"></button>
+  </nav>
+  <fieldset id="levels"><legend data-t="level"></legend>
+    <label><input type="radio" name="level" value="1"><span data-t="level_1"></span></label>
+    <label><input type="radio" name="level" value="2"><span data-t="level_2"></span></label>
+    <label><input type="radio" name="level" value="3"><span data-t="level_3"></span></label>
+  </fieldset>
+  <form id="codeForm"><label for="code" data-t="code"></label><input type="text" id="code" autocomplete="off" spellcheck="false" maxlength="9"><button data-t="openCode"></button></form>
+  <div class="end">
+    <button type="button" id="help" data-t="help"></button>
+    <button type="button" id="lang"></button>
+  </div>
+</header>
+<main>
+  <section id="window">
+    <figure id="paneBox">
+      <svg id="pane" viewBox="0 0 720 420" tabindex="0" role="img"></svg>
+      <figcaption><span id="paneName"></span><label class="check"><input type="checkbox" id="loupe"><span data-t="loupe"></span></label></figcaption>
+    </figure>
+    <figure id="sideBox" hidden>
+      <svg id="sideView" viewBox="0 0 720 250" role="img"></svg>
+      <figcaption><span id="sideName"></span></figcaption>
+    </figure>
+  </section>
+  <section id="sill">
+    <div id="task"></div>
+    <div id="move"><p id="status" role="status"></p><button type="button" id="next" class="act" data-t="next"></button></div>
+  </section>
+</main>
+<dialog id="about" aria-labelledby="aboutTitle">
+  <h2 id="aboutTitle" data-t="help"></h2>
+  <h3 data-t="rulesTitle"></h3><ul id="rules"></ul>
+  <h3 data-t="resultsTitle"></h3>
+  <table id="results"></table>
+  <button type="button" id="clear" data-t="clear"></button>
+  <h3 data-t="limitsTitle"></h3><ul id="limits"></ul>
+  <h3 data-t="sourcesTitle"></h3><ul id="sources"></ul>
+  <h3><label for="theme" data-t="theme"></label></h3><select id="theme"></select>
+  <h3 data-t="networkTitle"></h3><p id="network"></p>
+  <div id="updates">
+    <h3 data-t="updateTitle"></h3>
+    <label class="check"><input type="checkbox" id="updateAuto"><span data-t="updateAuto"></span></label>
+    <div class="row"><button type="button" id="updateCheck" data-t="updateCheck"></button><a id="updatePage" target="_blank" rel="noreferrer" data-t="updatePage"></a></div>
+    <p id="updateState" role="status"></p>
+  </div>
+  <form method="dialog"><button class="act" data-t="close"></button></form>
+</dialog>
+<script>
+'use strict';
+// Everything that differs per tool and is needed in more than one place.
+const TOOL = {
+  id: 'glass-fracture-practice',          // name of the repository; also the prefix for everything stored in the browser
+  version: '1.1.0',      // the release gets the same number, with a v in front
+  file: 'Glass-Fracture-Practice.html',      // the finished program in dist/
+  connect: [],  // addresses the tool gets data from; if empty, the browser blocks all internet once a file is open
+};
+if (typeof module !== 'undefined') module.exports = TOOL;
+</script>
+<script>
+'use strict';
+// Texts of the shared parts. The texts of the tool itself are in text.js; a text there with the same name wins.
+globalThis.KIT_TEXT = {
+  nl: {
+    other: 'English', help: 'Uitleg', close: 'Sluiten', clear: 'Leegmaken', release: 'Laat los om te openen', limitsTitle: 'Waar je op moet letten',
+    theme: 'Weergave', theme_system: 'Zoals het apparaat', theme_light: 'Licht', theme_dark: 'Donker',
+    networkTitle: 'Internet', networkSealed: 'Je bestanden blijven op je eigen computer. Zodra je een bestand opent, blokkeert de browser elke verbinding, tot je op Leegmaken klikt.',
+    networkOther: 'Het programma haalt gegevens op bij: {hosts}.', networkUpdates: 'Het gedownloade programma kijkt hoogstens één keer per dag bij GitHub of er een nieuwe versie is.', versionNow: 'Dit is versie {v}.',
+    feedbackTitle: 'Feedback', feedbackOpen: 'Feedback geven op GitHub', feedbackText: 'Opent een bericht op GitHub met alleen de naam en versie van dit programma, je browser en de taal al ingevuld. Je leest het na en verstuurt het zelf. Daarvoor heb je een GitHub-account nodig, en iedereen kan het bericht lezen.',
+    feedbackWhat: '**Wat gaat er mis, of wat mis je?**', feedbackBefore: '**Wat deed je vlak daarvoor?**', feedbackPublic: '_Iedereen kan dit lezen. Zet er geen zaakgegevens, namen of eigen bestanden in._',
+    feedbackLang: 'Nederlands', feedbackFile: 'geopend als bestand', feedbackWeb: 'geopend op een website',
+    progressOpen: 'Naar mijn voortgang', progressText: 'zet deze totalen op één pagina met die van de andere oefentools. Ze blijven in je browser.',
+    updateNew: 'Versie {v} staat klaar; je gebruikt {now}. Klik op Bijwerken en kies dit programmabestand om het te vervangen.',
+    updateInstall: 'Bijwerken', updateLater: 'Later', updateTitle: 'Updates', updateCheck: 'Zoek nu', updateAuto: 'Elke dag automatisch naar updates zoeken', updatePage: 'Alle versies op GitHub',
+    updateBusy: 'Bezig met zoeken.', updateNone: 'Je hebt de nieuwste versie.', updateFail: 'Zoeken lukte niet. Controleer je internetverbinding of probeer het later opnieuw.',
+    updateSealed: 'Er is een bestand open, dus internet is geblokkeerd. Klik eerst op Leegmaken.',
+    updateSaved: 'Versie {v} staat bij je downloads. Open dat bestand; het oude kun je weggooien.', updateWriteFail: 'Vervangen lukte niet. Download versie {v} via Uitleg, Alle versies op GitHub.',
+    updateDone: 'Bijgewerkt naar versie {v}.', updateElsewhere: 'Versie {v} is opgeslagen, maar dit is nog het oude bestand. Open het nieuwe.',
+  },
+  en: {
+    other: 'Nederlands', help: 'Help', close: 'Close', clear: 'Clear', release: 'Release to open', limitsTitle: 'Keep in mind',
+    theme: 'Appearance', theme_system: 'Same as device', theme_light: 'Light', theme_dark: 'Dark',
+    networkTitle: 'Internet', networkSealed: 'Your files stay on your own computer. As soon as you open a file, the browser blocks every connection, until you click Clear.',
+    networkOther: 'The program gets data from: {hosts}.', networkUpdates: 'The downloaded program asks GitHub at most once a day whether there is a new version.', versionNow: 'This is version {v}.',
+    feedbackTitle: 'Feedback', feedbackOpen: 'Give feedback on GitHub', feedbackText: 'Opens a message on GitHub with only the name and version of this program, your browser and the language filled in. You read it and send it yourself. You need a GitHub account for that, and everyone can read the message.',
+    feedbackWhat: '**What goes wrong, or what is missing?**', feedbackBefore: '**What did you do just before that?**', feedbackPublic: '_Everyone can read this. Do not include case data, names or your own files._',
+    feedbackLang: 'English', feedbackFile: 'opened as a file', feedbackWeb: 'opened on a website',
+    progressOpen: 'To my progress', progressText: 'puts these totals on one page with those of the other practice tools. They stay in your browser.',
+    updateNew: 'Version {v} is ready; you are using {now}. Click Update and choose this program file to replace it.',
+    updateInstall: 'Update', updateLater: 'Later', updateTitle: 'Updates', updateCheck: 'Check now', updateAuto: 'Check for updates automatically every day', updatePage: 'All versions on GitHub',
+    updateBusy: 'Checking.', updateNone: 'You have the latest version.', updateFail: 'Checking failed. Check your internet connection or try again later.',
+    updateSealed: 'A file is open, so internet is blocked. Click Clear first.',
+    updateSaved: 'Version {v} is in your downloads. Open that file; you can delete the old one.', updateWriteFail: 'Replacing failed. Download version {v} through Help, All versions on GitHub.',
+    updateDone: 'Updated to version {v}.', updateElsewhere: 'Version {v} is saved, but this is still the old file. Open the new one.',
+  },
+};
+</script>
+<script>
+'use strict';
+// Shared by all tools made from the starter kit: files, tables, language, theme, storage and updates.
+// Keep changes for one tool in app.js, so that this file stays the same everywhere.
+
+// ---------- without a screen (also used by test.js) ----------
+const Kit = {
+  // Reads comma, semicolon or tab separated text, with quotes, into rows of cells.
+  parseCsv(text) {
+    text = text.replace(/^\uFEFF/, '');
+    const first = text.split(/\r?\n/, 1)[0].replace(/"[^"]*"/g, '');
+    const sep = [';', '\t', ','].map((s) => [first.split(s).length, s]).sort((a, b) => b[0] - a[0])[0][1];
+    const rows = [];
+    let row = [], cell = '', quoted = false;
+    const endRow = () => { row.push(cell); if (row.length > 1 || row[0].trim()) rows.push(row); row = []; cell = ''; };
+    for (let i = 0; i < text.length; i++) {
+      const c = text[i];
+      if (quoted) {
+        if (c !== '"') cell += c;
+        else if (text[i + 1] === '"') { cell += '"'; i++; } else quoted = false;
+      } else if (c === '"' && cell === '') quoted = true;
+      else if (c === sep) { row.push(cell); cell = ''; }
+      else if (c === '\n' || c === '\r') { if (c === '\r' && text[i + 1] === '\n') i++; endRow(); }
+      else cell += c;
+    }
+    if (cell || row.length) endRow();
+    return rows;
+  },
+  // Dutch Excel expects a semicolon and a decimal comma. Text that Excel would run as a formula gets an apostrophe.
+  toCsv(rows, lang) {
+    const nl = lang === 'nl', sep = nl ? ';' : ',';
+    const cell = (v) => {
+      if (typeof v === 'number') return nl ? String(v).replace('.', ',') : String(v);
+      let s = String(v ?? '');
+      if (/^[=+\-@\t\r]/.test(s) && Kit.number(s) === null) s = `'${s}`;
+      return /[";,\t\r\n]/.test(s) ? `"${s.replaceAll('"', '""')}"` : s;
+    };
+    return '\uFEFF' + rows.map((r) => r.map(cell).join(sep)).join('\r\n') + '\r\n';
+  },
+  // '1.234,5', '1,234.5', '12,4' and '1e-3' become numbers; anything else becomes null.
+  // One separator is read as the decimal sign, so '1.234' is 1.234.
+  number(s) {
+    s = String(s).trim().replace(/[\s\u00a0\u202f]/g, '');
+    if (/^[+-]?\d{1,3}(\.\d{3})+,\d+$/.test(s) || /^[+-]?\d{1,3}(\.\d{3}){2,}$/.test(s)) s = s.replaceAll('.', '').replace(',', '.');
+    else if (/^[+-]?\d{1,3}(,\d{3})+\.\d+$/.test(s) || /^[+-]?\d{1,3}(,\d{3}){2,}$/.test(s)) s = s.replaceAll(',', '');
+    else s = s.replace(',', '.');
+    return /^[+-]?(\d+\.?\d*|\.\d+)(e[+-]?\d+)?$/i.test(s) ? Number(s) : null;
+  },
+  isNewer(a, b) { // is version a newer than version b?
+    const [x, y] = [a, b].map((v) => v.split('.').map(Number));
+    const i = x.findIndex((n, k) => n !== y[k]);
+    return i >= 0 && x[i] > y[i];
+  },
+};
+globalThis.Kit = Kit;
+
+if (typeof document !== 'undefined') {
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+
+  // ---------- storage ----------
+  // All tools on svgbml.github.io share one storage, so every key starts with the name of the tool.
+  const recall = (key, fallback = null) => { try { return JSON.parse(localStorage.getItem(`${TOOL.id}:${key}`)) ?? fallback; } catch { return fallback; } };
+  const remember = (key, value) => { try { localStorage.setItem(`${TOOL.id}:${key}`, JSON.stringify(value)); return true; } catch { return false; } };
+
+  // ---------- language and theme ----------
+  let lang = recall('lang') || (navigator.language.startsWith('nl') ? 'nl' : 'en');
+  const all = (key) => TEXT[lang][key] ?? KIT_TEXT[lang][key];
+  const t = (key, vars = {}) => all(key).replace(/\{(\w+)\}/g, (_, k) => vars[k]);
+  const num = (n, digits = 2) => (n === null ? '' : n.toLocaleString(lang === 'nl' ? 'nl-NL' : 'en-GB', { maximumFractionDigits: digits }));
+  const themes = ['system', 'light', 'dark'];
+  let theme = recall('theme', 'system');
+  function setTheme() {
+    if (theme === 'system') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = theme;
+    $('theme').value = theme;
+  }
+  function renderText() {
+    document.documentElement.lang = lang;
+    document.title = t('app');
+    document.querySelectorAll('[data-t]').forEach((e) => { e.textContent = t(e.dataset.t); });
+    $('lang').textContent = t('other');
+    $('lang').lang = lang === 'nl' ? 'en' : 'nl';
+    $('limits').replaceChildren(...all('limits').map((x) => el('li', {}, x)));
+    $('network').textContent = [TOOL.connect.length ? t('networkOther', { hosts: TOOL.connect.map((u) => new URL(u).host).join(', ') }) : t('networkSealed'), t('networkUpdates'), t('versionNow', { v: TOOL.version })].join(' ');
+    $('theme').replaceChildren(...themes.map((x) => el('option', { value: x }, t('theme_' + x))));
+    setTheme();
+    renderFeedback();
+    renderUpdate();
+    render(); // in app.js
+  }
+
+  // ---------- files ----------
+  function download(name, content, type = 'text/csv') {
+    const a = el('a', { href: URL.createObjectURL(new Blob([content], { type })), download: name });
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+  }
+  // UTF-8, or the older Windows encoding that Excel and many instruments still write.
+  async function readText(file) {
+    const bytes = await file.arrayBuffer();
+    try { return new TextDecoder('utf-8', { fatal: true }).decode(bytes); } catch { return new TextDecoder('windows-1252').decode(bytes); }
+  }
+  // Calls open(files) for the file button and for files dropped anywhere in the window.
+  function onFiles(open) {
+    let depth = 0;
+    const hint = (on) => { $('hint').hidden = !on; };
+    const hasFiles = (e) => e.dataTransfer?.types.includes('Files');
+    $('files').onchange = async (e) => { const list = [...e.target.files]; e.target.value = ''; if (list.length) { seal(); await open(list); } };
+    addEventListener('dragenter', (e) => { if (!hasFiles(e)) return; e.preventDefault(); depth++; hint(true); });
+    addEventListener('dragleave', () => { if (--depth <= 0) { depth = 0; hint(false); } });
+    addEventListener('dragover', (e) => { if (hasFiles(e)) e.preventDefault(); });
+    addEventListener('drop', async (e) => { if (!hasFiles(e)) return; e.preventDefault(); depth = 0; hint(false); const list = [...e.dataTransfer.files]; if (list.length) { seal(); await open(list); } });
+  }
+
+  // ---------- feedback ----------
+  // Fills in a new issue on GitHub. The person sees it there and sends it. Nothing from the person's files, answers or
+  // screen may go in here: only the name and version of the tool, the browser and the language.
+  function browserName(ua = navigator.userAgent) {
+    const [, name, v] = [['Edge', /Edg\w*\/(\d+)/], ['Opera', /OPR\/(\d+)/], ['Firefox', /(?:Firefox|FxiOS)\/(\d+)/], ['Chrome', /(?:Chrome|CriOS)\/(\d+)/], ['Safari', /Version\/(\d+).*Safari/]]
+      .map(([n, re]) => [re.test(ua), n, ua.match(re)?.[1]]).find(([ok]) => ok) ?? [];
+    const on = [['Android', /Android/], ['iPhone/iPad', /iPhone|iPad/], ['Windows', /Windows/], ['macOS', /Macintosh/], ['Linux', /Linux|CrOS/]].find(([, re]) => re.test(ua))?.[0];
+    return [name ? `${name} ${v}` : '?', on].filter(Boolean).join(', ');
+  }
+  function feedbackUrl() {
+    const facts = [`${TOOL.id} ${TOOL.version}`, browserName(), t('feedbackLang'), t(location.protocol === 'file:' ? 'feedbackFile' : 'feedbackWeb')];
+    const body = `${t('feedbackWhat')}\n\n\n\n${t('feedbackBefore')}\n\n\n\n${t('feedbackPublic')}\n\n---\n${facts.join('\n')}\n`;
+    return `https://github.com/svgbml/${TOOL.id}/issues/new?body=${encodeURIComponent(body)}`;
+  }
+  const feedbackBox = el('div', { id: 'feedback' }); // the kit makes this itself, so index.html needs nothing for it
+  function renderFeedback() {
+    feedbackBox.replaceChildren(el('h3', {}, t('feedbackTitle')), el('p', {}, t('feedbackText')),
+      el('p', {}, el('a', { href: feedbackUrl(), target: '_blank', rel: 'noreferrer' }, t('feedbackOpen'))));
+    if (!feedbackBox.isConnected) $('updates').before(feedbackBox);
+  }
+
+  // ---------- progress of practice tools ----------
+  // Puts a link after an element that opens the page with the results of all practice tools.
+  // parts: [[name nl, name en, right, total], ...] in whole numbers, counted since the results were last cleared.
+  // points: the numbers are points instead of questions. Call it each time the results are drawn; without results it hides.
+  // Leave out a total whose parts are in the list too, or answers count twice. The part after # is not sent to a server.
+  const bothNames = (key) => [TEXT.nl[key], TEXT.en[key]];
+  const progressBox = el('p', { id: 'progressLink' });
+  function showProgress(after, parts, points = false) {
+    const p = parts.filter((x) => x[3] > 0);
+    const code = btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify({ v: 1, t: TOOL.id, k: points ? 'p' : 'n', p }))));
+    const href = `https://svgbml.github.io/#voortgang=${code.replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')}`;
+    progressBox.replaceChildren(el('a', { href, target: '_blank', rel: 'noreferrer' }, t('progressOpen')), ` ${t('progressText')}`);
+    progressBox.hidden = !p.length;
+    if (!progressBox.isConnected) after.after(progressBox);
+  }
+
+  // ---------- updates ----------
+  // The release workflow puts the newest program and latest.json on the branch "program".
+  // Only for the downloaded file: a page on the web is always the newest version.
+  const canUpdate = location.protocol === 'file:';
+  const source = `https://raw.githubusercontent.com/svgbml/${TOOL.id}/program/`;
+  const releases = `https://github.com/svgbml/${TOOL.id}/releases/latest`;
+  let updateState = null, newest = null, later = false, sealed = false; // newest: { version, bytes }, downloaded and checked
+  const get = async (name) => {
+    const r = await fetch(source + name, { cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer', signal: AbortSignal.timeout(20000) });
+    if (!r.ok) throw new Error(r.status);
+    return r;
+  };
+  function renderUpdate() {
+    const vars = { v: newest?.version, now: TOOL.version };
+    $('update').hidden = !newest || later;
+    $('updateText').textContent = newest ? t(updateState === 'updateSaved' || updateState === 'updateWriteFail' ? updateState : 'updateNew', vars) : '';
+    $('updates').hidden = !canUpdate;
+    $('updateAuto').checked = recall('auto', true);
+    $('updateCheck').disabled = sealed || updateState === 'updateBusy';
+    $('updatePage').href = releases;
+    $('updateState').textContent = sealed && !newest ? t('updateSealed') : updateState ? t(updateState, vars) : '';
+  }
+  async function checkUpdate() {
+    updateState = 'updateBusy';
+    renderUpdate();
+    try {
+      const { version, sha256 } = await (await get('latest.json')).json();
+      if (!/^\d+\.\d+\.\d+$/.test(version)) throw new Error('version');
+      remember('newest', version);
+      if (Kit.isNewer(version, TOOL.version)) {
+        const bytes = await (await get(`v${version}.html`)).arrayBuffer();
+        const hash = [...new Uint8Array(await crypto.subtle.digest('SHA-256', bytes))].map((b) => b.toString(16).padStart(2, '0')).join('');
+        if (hash !== sha256) throw new Error('incomplete download');
+        newest = { version, bytes };
+        later = false;
+        updateState = 'updateNew';
+      } else updateState = 'updateNone';
+    } catch { updateState = 'updateFail'; } // offline, no release yet, or an incomplete download
+    remember('checked', Date.now());
+    renderUpdate();
+  }
+  // Chrome and Edge can replace the program itself; other browsers save the new file as a download.
+  async function installUpdate() {
+    const { version, bytes } = newest;
+    if (!globalThis.showSaveFilePicker) {
+      download(TOOL.file, bytes, 'text/html');
+      updateState = 'updateSaved';
+      return renderUpdate();
+    }
+    try {
+      const own = decodeURIComponent(location.pathname.split('/').pop()) || TOOL.file;
+      const handle = await showSaveFilePicker({ id: 'program', startIn: 'downloads', suggestedName: own, types: [{ accept: { 'text/html': ['.html'] } }] });
+      const out = await handle.createWritable();
+      await out.write(bytes);
+      await out.close();
+      remember('installed', version);
+      location.reload(); // the same file, now with the new version in it
+    } catch (e) {
+      if (e.name === 'AbortError') return; // the person closed the window
+      updateState = 'updateWriteFail';
+      renderUpdate();
+    }
+  }
+  // After this the browser refuses every connection until the page is loaded again.
+  // onFiles calls it; call it yourself when private data comes in another way, such as typing or pasting.
+  function seal() {
+    if (sealed || TOOL.connect.length) return;
+    sealed = true;
+    document.head.append(el('meta', { httpEquiv: 'Content-Security-Policy', content: "connect-src 'none'" }));
+    renderUpdate();
+  }
+
+  // ---------- start ----------
+  // app.js calls this once, after it has defined render().
+  function start() {
+    $('lang').onclick = () => { lang = lang === 'nl' ? 'en' : 'nl'; remember('lang', lang); renderText(); };
+    $('theme').onchange = () => { theme = $('theme').value; remember('theme', theme); setTheme(); };
+    $('help').onclick = () => $('about').showModal();
+    $('clear').onclick = () => location.reload(); // empties everything and allows the update check again
+    $('updateCheck').onclick = checkUpdate;
+    $('updateInstall').onclick = installUpdate;
+    $('updateLater').onclick = () => { later = true; renderUpdate(); };
+    $('updateAuto').onchange = () => remember('auto', $('updateAuto').checked);
+    renderText();
+    const installed = recall('installed'); // set just before the restart after an update
+    if (installed) {
+      remember('installed', null);
+      $('status').textContent = installed === TOOL.version ? t('updateDone', { v: installed }) : t('updateElsewhere', { v: installed });
+      if (installed !== TOOL.version) return;
+    }
+    const known = recall('newest') || TOOL.version;
+    if (canUpdate && recall('auto', true) && (Date.now() - recall('checked', 0) > 864e5 || Kit.isNewer(known, TOOL.version))) checkUpdate();
+  }
+  Object.assign(globalThis, { $, el, recall, remember, t, num, download, readText, onFiles, seal, start, showProgress, bothNames });
+  Object.defineProperty(globalThis, 'lang', { get: () => lang });
+}
+</script>
+<script>
+'use strict';
+// Grows invented cracks in a pane, one impact after the other, and remembers which crack stopped at which. No screen in here.
+// A pane is 720 by 420 units. Every crack is a line of points; a later crack stops at an earlier one.
+const Fracture = (() => {
+  const W = 720, H = 420, STEP = 5;
+
+  function random(seed) { // the same seed always gives the same numbers
+    let a = 2166136261;
+    for (const c of seed) a = Math.imul(a ^ c.charCodeAt(0), 16777619);
+    const next = () => { a = (a + 0x6d2b79f5) | 0; let x = Math.imul(a ^ (a >>> 15), 1 | a); x = (x + Math.imul(x ^ (x >>> 7), 61 | x)) ^ x; return ((x ^ (x >>> 14)) >>> 0) / 4294967296; };
+    next.between = (lo, hi) => lo + (hi - lo) * next();
+    next.pick = (list) => list[Math.floor(next() * list.length)];
+    next.shuffle = (list) => { const b = [...list]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(next() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+    return next;
+  }
+  const dist = (p, q) => Math.hypot(p[0] - q[0], p[1] - q[1]);
+  const inside = (p) => p[0] > 0 && p[1] > 0 && p[0] < W && p[1] < H;
+  function nearest(p, a, b) { // the point of a-b closest to p
+    const dx = b[0] - a[0], dy = b[1] - a[1], l = dx * dx + dy * dy;
+    const u = l ? Math.max(0, Math.min(1, ((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / l)) : 0;
+    return [a[0] + u * dx, a[1] + u * dy];
+  }
+  function cross(a, b, c, d) { // where a-b crosses c-d, as a fraction of a-b
+    const rx = b[0] - a[0], ry = b[1] - a[1], sx = d[0] - c[0], sy = d[1] - c[1], k = rx * sy - ry * sx;
+    if (Math.abs(k) < 1e-9) return null;
+    const u = ((c[0] - a[0]) * sy - (c[1] - a[1]) * sx) / k, v = ((c[0] - a[0]) * ry - (c[1] - a[1]) * rx) / k;
+    return u >= 0 && u <= 1 && v >= 0 && v <= 1 ? u : null;
+  }
+  // The rectangle around a crack, so that far away cracks can be skipped quickly.
+  function box(c) {
+    if (c.box?.n === c.points.length) return c.box;
+    const xs = c.points.map((p) => p[0]), ys = c.points.map((p) => p[1]);
+    return (c.box = { n: c.points.length, x0: Math.min(...xs), x1: Math.max(...xs), y0: Math.min(...ys), y1: Math.max(...ys) });
+  }
+  const away = (c, x0, x1, y0, y1) => { const b = box(c); return b.x0 > x1 || b.x1 < x0 || b.y0 > y1 || b.y1 < y0; };
+  // The first earlier crack on the way from a to b.
+  function firstHit(a, b, cracks) {
+    let best = null;
+    const x0 = Math.min(a[0], b[0]), x1 = Math.max(a[0], b[0]), y0 = Math.min(a[1], b[1]), y1 = Math.max(a[1], b[1]);
+    for (const c of cracks) if (!away(c, x0, x1, y0, y1)) for (let i = 1; i < c.points.length; i++) {
+      const u = cross(a, b, c.points[i - 1], c.points[i]);
+      if (u !== null && (!best || u < best.u)) best = { u, crack: c, at: [a[0] + u * (b[0] - a[0]), a[1] + u * (b[1] - a[1])], from: c.points[i - 1], to: c.points[i] };
+    }
+    return best;
+  }
+  function closest(p, cracks, reach) {
+    let best = null;
+    for (const c of cracks) if (!away(c, p[0] - reach, p[0] + reach, p[1] - reach, p[1] + reach)) for (let i = 1; i < c.points.length; i++) {
+      const q = nearest(p, c.points[i - 1], c.points[i]), d = dist(p, q);
+      if (d < reach && (!best || d < best.d)) best = { d, at: q, crack: c };
+    }
+    return best;
+  }
+  // One crack, step by step. It wanders a little, turns towards an earlier crack when it comes close, and stops there.
+  function grow(rnd, start, angle, length, earlier, { wander = 0.03, skip = 0, own = [] } = {}) {
+    const points = [start];
+    let p = start, drift = 0;
+    for (let gone = 0; gone < length; gone += STEP) {
+      drift = drift * 0.9 + rnd.between(-wander, wander);
+      angle += drift;
+      const seen = gone > 40 ? [...earlier, ...own] : earlier; // cracks of one impact all start at the same point
+      const near = gone > skip && closest(p, seen, 15);
+      if (near && near.d > 0.5) {
+        const to = Math.atan2(near.at[1] - p[1], near.at[0] - p[0]), turn = Math.atan2(Math.sin(to - angle), Math.cos(to - angle));
+        if (Math.abs(turn) < 1.75) angle += turn * 0.45;
+      }
+      const q = [p[0] + STEP * Math.cos(angle), p[1] + STEP * Math.sin(angle)];
+      const hit = gone >= skip ? firstHit(p, q, seen) : null;
+      if (hit) { points.push(hit.at); return { points, end: 'crack', hit, angle }; }
+      if (!inside(q)) {
+        const edges = [[[0, 0], [W, 0]], [[W, 0], [W, H]], [[W, H], [0, H]], [[0, H], [0, 0]]].map(([a, b]) => cross(p, q, a, b)).filter((u) => u !== null);
+        const u = Math.min(1, ...edges);
+        points.push([p[0] + u * (q[0] - p[0]), p[1] + u * (q[1] - p[1])]);
+        return { points, end: 'edge', angle };
+      }
+      points.push(q);
+      p = q;
+    }
+    return { points, end: 'free', angle };
+  }
+
+  // One impact: radial cracks first, then concentric cracks between them.
+  // reach: length of the radial cracks; rings: how far out the concentric cracks go; jog: chance that a stopped crack goes on, displaced, behind the earlier one.
+  function impact(rnd, owner, centre, earlier, { count, reach, rings = 2, jog = 0, gap = 26 }) {
+    const own = [], turn = rnd.between(0, 6.3);
+    for (let i = 0; i < count; i++) {
+      const angle = turn + ((i + rnd.between(-0.26, 0.26)) / count) * 2 * Math.PI;
+      const g = grow(rnd, centre, angle, reach * rnd.between(0.75, 1.2), earlier, { own, wander: 0.011 });
+      own.push({ owner, kind: 'radial', angle, ...g });
+      if (g.end === 'crack' && g.hit.crack.owner !== owner && rnd() < jog) {
+        const { from, to, at } = g.hit, l = dist(from, to) || 1, side = rnd.pick([-1, 1]) * rnd.between(7, 11);
+        const along = [at[0] + ((to[0] - from[0]) / l) * side, at[1] + ((to[1] - from[1]) / l) * side];
+        const foot = closest(along, [g.hit.crack], 6);
+        if (!foot) continue;
+        const start = [foot.at[0] + 0.6 * Math.cos(g.angle), foot.at[1] + 0.6 * Math.sin(g.angle)];
+        const more = grow(rnd, start, g.angle, rnd.between(30, 70), [...earlier, ...own], { skip: 10, wander: 0.011 });
+        if (more.points.length > 4 && ![1, 2, 3, 4].some((k) => firstHit(k > 1 ? more.points[k - 1] : start, more.points[k], [...earlier, ...own]))) own.push({ owner, kind: 'jog', angle: g.angle, start: foot.at, ...more, points: [foot.at, ...more.points.slice(1)], end: more.end });
+      }
+    }
+    const radials = own.filter((c) => c.kind === 'radial');
+    const at = (c, r) => c.points.find((p) => dist(p, centre) >= r);
+    for (let ring = 1; ring <= rings; ring++) for (let i = 0; i < radials.length; i++) {
+      if (rnd() < 0.12 + 0.13 * ring) continue; // rings are rarely complete
+      const r = gap * (ring * 0.95 + 0.12 * ring * ring) * rnd.between(0.88, 1.12), a = at(radials[i], r), b = at(radials[(i + 1) % radials.length], r * rnd.between(0.93, 1.07));
+      if (!a || !b || dist(a, b) > 2 * r) continue;
+      const others = [...earlier, ...own.filter((c) => c !== radials[i] && c !== radials[(i + 1) % radials.length])];
+      const inwards = (p, q) => [p[0] + (q[0] - p[0]) * 0.02, p[1] + (q[1] - p[1]) * 0.02];
+      const hit = firstHit(inwards(a, b), inwards(b, a), others);
+      if (!hit) { own.push({ owner, kind: 'concentric', points: [a, b], end: 'own' }); continue; }
+      own.push({ owner, kind: 'concentric', points: [a, hit.at], end: 'crack', hit });
+      const back = firstHit(inwards(b, a), inwards(a, b), others);
+      own.push({ owner, kind: 'concentric', points: [b, back.at], end: 'crack', hit: back });
+    }
+    return own;
+  }
+
+  // Which impact is certainly earlier: directly, because its crack stopped another one, or through a third impact.
+  function relations(n, stops) {
+    const before = Array.from({ length: n }, () => Array(n).fill(false));
+    for (const s of stops) before[s.earlier][s.later] = true;
+    for (let k = 0; k < n; k++) for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) if (before[i][k] && before[k][j]) before[i][j] = true;
+    return before;
+  }
+
+  // A pane with n impacts. Owners are numbered by their letter (0 = A), so the letters say nothing about the order.
+  function sequence(rnd, n, { apart, jog }) {
+    for (let attempt = 0; attempt < 400; attempt++) {
+      const order = rnd.shuffle([...Array(n).keys()]), centres = [];
+      for (let tries = 0; centres.length < n && tries < 200; tries++) {
+        const p = [rnd.between(75, W - 75), rnd.between(75, H - 75)];
+        if (centres.every((q) => dist(p, q) > [0, 0, 210, 180, 155][n])) centres.push(p);
+      }
+      if (centres.length < n) continue;
+      centres.sort((a, b) => a[0] - b[0]); // letters run from left to right
+      let cracks = [], stops = [];
+      for (const owner of order) {
+        const short = apart && rnd() < 0.6;
+        let found = null;
+        for (let k = 0; k < 12 && !found; k++) { // the same blow again, until the cracks can be read
+          const all = [...cracks, ...impact(rnd, owner, centres[owner], cracks, { count: Math.round(rnd.between(7, n > 2 ? 9.4 : 11.4)), reach: short ? rnd.between(85, 135) : rnd.between(260, 700), jog })];
+          const at = stopsOf(all);
+          if (readable(all, at, centres)) found = [all, at];
+        }
+        if (!found) { cracks = null; break; }
+        [cracks, stops] = found;
+      }
+      if (!cracks) continue;
+      const before = relations(n, stops), pairs = [];
+      for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) pairs.push({ a: i, b: j, answer: before[i][j] ? 'a' : before[j][i] ? 'b' : 'none' });
+      const open = pairs.filter((p) => p.answer === 'none').length;
+      if (apart ? open < 1 || open > pairs.length - (n > 2 ? 1 : 0) : open > (n > 3 ? 2 : 0)) continue;
+      // At least two places where a direct relation can be seen.
+      const counts = {};
+      for (const s of stops) counts[`${s.earlier}${s.later}`] = (counts[`${s.earlier}${s.later}`] ?? 0) + 1;
+      if (Object.values(counts).some((c) => c < 2)) continue;
+      for (const p of pairs) {
+        p.stops = stops.filter((s) => (s.earlier === p.a && s.later === p.b) || (s.earlier === p.b && s.later === p.a));
+        if (p.answer !== 'none' && !p.stops.length) {
+          const [x, y] = p.answer === 'a' ? [p.a, p.b] : [p.b, p.a];
+          p.via = [...Array(n).keys()].find((k) => before[x][k] && before[k][y]);
+        }
+      }
+      return { n, order, centres, cracks, stops, pairs, jogs: cracks.filter((c) => c.kind === 'jog').length };
+    }
+    throw new Error('no pane found');
+  }
+  const stopsOf = (cracks) => cracks.filter((c) => c.end === 'crack' && c.hit.crack.owner !== c.owner).map((c) => ({ earlier: c.hit.crack.owner, later: c.owner, at: c.hit.at }));
+  // Refuses panes that cannot be read: loose ends almost touching another crack, stops next to an impact or near the end of a crack.
+  function readable(cracks, stops, centres) {
+    for (const c of cracks) if (c.end === 'edge' && closest(c.points.at(-1), cracks.filter((o) => o.owner !== c.owner), 8)) return false;
+    for (const c of cracks) if (c.end === 'free' && closest(c.points.at(-1), cracks.filter((o) => o !== c && o.owner !== c.owner), 13)) return false;
+    for (const s of stops) {
+      if (centres.some((c) => dist(c, s.at) < 24)) return false;
+      if (s.at[0] < 6 || s.at[1] < 6 || s.at[0] > W - 6 || s.at[1] > H - 6) return false;
+    }
+    for (const c of cracks) if (c.end === 'free' && stops.some((s) => dist(s.at, c.points.at(-1)) < 14)) return false;
+    // Two stops on opposite sides of one earlier crack look like one crack that runs through.
+    // The same goes for a stop where a crack of another impact begins or ends.
+    for (const c of cracks) for (const p of c.end === 'crack' ? [c.points.at(-1), ...(c.kind === 'jog' ? [c.points[0]] : [])] : c.kind === 'jog' ? [c.points[0]] : [])
+      for (const o of cracks) if (o.owner !== c.owner && (dist(p, o.points.at(-1)) < 6 || (o.kind !== 'radial' && dist(p, o.points[0]) < 6))) return false;
+    const feet = [...stops.map((s) => s.at), ...cracks.filter((c) => c.kind === 'jog').map((c) => c.points[0])];
+    for (let i = 0; i < feet.length; i++) for (let j = 0; j < i; j++) if (dist(feet[i], feet[j]) < 6) return false;
+    return true;
+  }
+
+  // Curved cracks that start at the edge of the pane and branch, without a point of impact.
+  function heat(rnd, starts) {
+    const cracks = [];
+    for (let s = 0; s < starts; s++) {
+      const side = rnd.pick([0, 1, 2, 3]), u = rnd.between(0.2, 0.8);
+      const from = [[u * W, 0.1], [W - 0.1, u * H], [u * W, H - 0.1], [0.1, u * H]][side], angle = [Math.PI / 2, Math.PI, -Math.PI / 2, 0][side];
+      const wave = (start, dir, length, level) => {
+        const points = [start], bend = rnd.between(0.03, 0.055) * rnd.pick([-1, 1]), period = rnd.between(110, 190), phase = rnd.between(0, 6.3);
+        let p = start, a = dir;
+        for (let gone = 0; gone < length; gone += STEP) {
+          a += bend * Math.sin((gone / period) * 2 * Math.PI + phase);
+          const q = [p[0] + STEP * Math.cos(a), p[1] + STEP * Math.sin(a)];
+          const hit = gone > 10 && firstHit(p, q, cracks);
+          if (hit) { points.push(hit.at); break; }
+          points.push(q);
+          if (!inside(q)) break;
+          p = q;
+        }
+        cracks.push({ owner: 0, kind: 'heat', points });
+        if (level < 2) for (let b = 0; b < 2 - level; b++) {
+          const i = Math.floor(points.length * rnd.between(0.3, 0.75));
+          if (i > 2 && i < points.length - 4) wave(points[i], Math.atan2(points[i + 1][1] - points[i][1], points[i + 1][0] - points[i][0]) + rnd.pick([-1, 1]) * rnd.between(0.5, 0.8), rnd.between(150, 420), level + 1);
+        }
+      };
+      wave(from, angle + rnd.between(-0.3, 0.3), rnd.between(500, 900), 0);
+    }
+    return cracks;
+  }
+  return { W, H, random, dist, nearest, cross, closest, impact, sequence, heat, relations };
+})();
+if (typeof module !== 'undefined') globalThis.Fracture = Fracture;
+</script>
+<script>
+'use strict';
+// Turns a code such as S2-4821 into an exercise and holds the right answers. No screen in here.
+// S = sequence of impacts, E = edge of a crack, C = cause; then the level (1 to 3) and a number of four digits.
+const Exercise = (() => {
+  const { W, H } = Fracture;
+  const other = { out: 'in', in: 'out' };
+
+  function parse(text) {
+    const m = /^\s*([SEC])\s*([1-3])\s*-?\s*(\d{4})\s*$/i.exec(text);
+    return m && { mode: m[1].toUpperCase(), level: Number(m[2]), code: `${m[1].toUpperCase()}${m[2]}-${m[3]}` };
+  }
+  const newCode = (mode, level) => `${mode}${level}-${String(Math.floor(Math.random() * 10000)).padStart(4, '0')}`;
+
+  function build(code) {
+    const { mode, level } = parse(code), rnd = Fracture.random(`glass ${code}`);
+    return { code, mode, level, ...{ S: sequence, E: edge, C: cause }[mode](rnd, level) };
+  }
+
+  function sequence(rnd, level) {
+    return Fracture.sequence(rnd, level + 1, { apart: rnd() < [0.3, 0.45, 0.5][level - 1], jog: level === 3 ? 0.3 : 0 });
+  }
+
+  // The side of a crack edge where the marks stand at right angles is the side where that crack started:
+  // the far side for a radial crack, the side of the force for a concentric crack.
+  const startSide = (kind, force) => (kind === 'radial' ? other[force] : force);
+
+  function edge(rnd, level) {
+    const force = rnd.pick(['out', 'in']);
+    let why = 'rule'; // why the side can or cannot be told
+    if (level > 1 && rnd() < 0.4) why = rnd.pick(level === 2 ? ['tempered', 'laminated'] : ['tempered', 'laminated', 'small', 'far', 'loose']);
+    const kind = why === 'far' ? 'radial' : rnd.pick(['radial', 'concentric']);
+    const glass = ['tempered', 'laminated'].includes(why) ? why : 'plain';
+    let cracks, spot, centre;
+    for (let k = 0; !spot; k++) {
+      if (k > 200) throw new Error('no edge found');
+      centre = [rnd.between(260, 460), rnd.between(160, 260)];
+      if (glass === 'tempered') { ({ cracks, spot } = dice(rnd)); break; }
+      cracks = Fracture.impact(rnd, 0, centre, [], { count: Math.round(rnd.between(7, 10)), reach: 900, rings: 2, gap: 48 });
+      const list = cracks.filter((c) => c.kind === kind && (kind === 'concentric' || c.end === 'edge'));
+      if (!list.length) continue;
+      const c = rnd.pick(list);
+      if (kind === 'concentric') spot = Fracture.dist(...c.points) > 24 ? c.points : null;
+      else spot = why === 'far' ? c.points.slice(-14) : c.points.filter((p) => { const d = Fracture.dist(p, centre); return d > 8 && d < 44; });
+      if (why === 'far' && Fracture.dist(spot[0], centre) < 130) spot = null;
+      if (spot && kind === 'radial' && towards(spot, centre) < 0.8) spot = null; // bent too much to recognise
+    }
+    const start = startSide(kind, force);
+    return { force, why, kind: glass === 'tempered' ? null : kind, glass, cracks, spot, centre, start,
+      top: level === 1 ? 'out' : rnd.pick(['out', 'in']), answer: why === 'rule' ? force : 'unknown',
+      run: rnd.pick([-1, 1]), hackle: level === 3 || (level === 2 && rnd() < 0.5), faint: [0, 0.25, 0.45][level - 1], seed: `${rnd()}` };
+  }
+  // 1 when a piece of crack points straight at the impact, 0 when it runs around it.
+  function towards(spot, centre) {
+    const [p, q] = [spot[0], spot.at(-1)], m = [(p[0] + q[0]) / 2 - centre[0], (p[1] + q[1]) / 2 - centre[1]], v = [q[0] - p[0], q[1] - p[1]];
+    return Math.abs(m[0] * v[0] + m[1] * v[1]) / Math.hypot(...m) / Math.hypot(...v);
+  }
+  // Tempered glass: small blocks everywhere.
+  function dice(rnd) {
+    const n = 45, m = 26, grid = [], cracks = [];
+    for (let j = 0; j <= m; j++) for (let i = 0; i <= n; i++) {
+      const rim = (v, most) => (v === 0 || v === most ? 0 : rnd.between(-0.36, 0.36));
+      grid.push([((i + rim(i, n) + (i && i < n && j % 2 ? 0.25 : 0)) / n) * W, ((j + rim(j, m)) / m) * H]);
+    }
+    const at = (i, j) => grid[j * (n + 1) + i];
+    for (let j = 0; j <= m; j++) for (let i = 0; i <= n; i++) {
+      if (i < n && j && j < m && rnd() > 0.08) cracks.push({ owner: 0, kind: 'dice', points: [at(i, j), at(i + 1, j)] });
+      if (j < m && i && i < n && rnd() > 0.08) cracks.push({ owner: 0, kind: 'dice', points: [at(i, j), at(i, j + 1)] });
+    }
+    return { cracks, spot: rnd.pick(cracks.filter((c) => c.points[0][0] > 200 && c.points[0][0] < 520 && c.points[0][1] > 120 && c.points[0][1] < 300)).points };
+  }
+
+  function cause(rnd, level) {
+    const u = rnd(), what = u < 0.54 ? 'high' : u < 0.77 ? 'low' : 'heat';
+    const force = rnd.pick(['out', 'in']), centre = [rnd.between(230, 490), rnd.between(140, 280)];
+    const lost = what === 'high' && level === 3 && rnd() < 0.3; // the splinters around the hole were not recovered
+    let cracks;
+    if (what === 'heat') cracks = Fracture.heat(rnd, level === 1 ? 1 : 2);
+    else if (what === 'low') cracks = Fracture.impact(rnd, 0, centre, [], { count: Math.round(rnd.between(7, 10)), reach: 700, rings: 3, gap: 34 });
+    else cracks = Fracture.impact(rnd, 0, centre, [], { count: Math.round(rnd.between(9, 14)), reach: rnd.between(90, 210), rings: rnd() < 0.5 ? 1 : 0, gap: 52 });
+    return { what, force, centre, cracks, lost, top: level === 1 ? 'out' : rnd.pick(['out', 'in']),
+      side: what === 'high' && !lost ? force : 'unknown',
+      angle: what === 'high' && !lost && level > 1 ? rnd.pick(['left', 'straight', 'right']) : null, seed: `${rnd()}` };
+  }
+  return { parse, newCode, build, startSide, other };
+})();
+if (typeof module !== 'undefined') globalThis.Exercise = Exercise;
+</script>
+<script>
+'use strict';
+// Draws the panes, the crack edges and the cross-sections as SVG. The colours are in style.css.
+const Draw = (() => {
+  const { W, H, random, dist } = Fracture;
+  const f = (n) => Math.round(n * 10) / 10;
+  const line = (points) => 'M' + points.map((p) => `${f(p[0])} ${f(p[1])}`).join('L');
+  const blob = (rnd, [x, y], r, n, rough) => line(Array.from({ length: n }, (_, i) => { const a = (i / n) * 2 * Math.PI, d = r * rnd.between(1 - rough, 1 + rough); return [x + d * Math.cos(a), y + d * Math.sin(a)]; })) + 'Z';
+
+  // Each crack is a dark line with a light one beside it, as light catches one side of a crack.
+  const crackLines = (cracks, colour = () => '') => {
+    const by = new Map();
+    for (const c of cracks) { const k = colour(c); by.set(k, (by.get(k) ?? '') + line(c.points)); }
+    return [...by].map(([k, d]) => `<path class="glint" d="${d}" transform="translate(1 1)"/><path class="crack ${k}" d="${d}"/>`).join('');
+  };
+  function badge([x, y], text, name, k) {
+    return `<g class="badge ${name}" transform="translate(${f(x)} ${f(y)}) scale(${k})"><circle r="15"/><text y="6">${text}</text></g>`;
+  }
+  // Keeps a letter inside the pane and off the point of impact itself.
+  const beside = ([x, y], d) => [x + (x > W - 2 * d ? -d : d), y + (y < 2 * d ? d : -d)];
+
+  function pane(ex, seen, size = 1) { // size: larger letters on a small screen
+    const rnd = random(`art ${ex.code}`);
+    let out = '';
+    if (ex.mode === 'S') {
+      out = crackLines(ex.cracks, (c) => (seen && (c.owner === seen.a || c.owner === seen.b) ? `own${c.owner}` : seen ? 'faded' : ''));
+      ex.centres.forEach((c) => { out += `<path class="crush" d="${blob(rnd, c, 6, 11, 0.4)}"/>`; });
+      return { art: out, marks: (seen?.stops ?? []).map((s) => `<circle class="stop" cx="${f(s.at[0])}" cy="${f(s.at[1])}" r="11"/>`).join('')
+        + ex.centres.map((c, i) => badge(beside(c, 18 + 8 * size), 'ABCD'[i], seen && (i === seen.a || i === seen.b) ? `own${i}` : '', size)).join('') };
+    }
+    out = crackLines(ex.cracks);
+    if (ex.mode === 'E') {
+      if (ex.glass !== 'tempered') out += `<path class="crush" d="${blob(rnd, ex.centre, 6, 11, 0.4)}"/>`;
+      return { art: `${out}<path class="spot" d="${line(ex.spot)}"/>`, marks: `<circle class="stop" cx="${f(ex.spot[ex.spot.length >> 1][0])}" cy="${f(ex.spot[ex.spot.length >> 1][1])}" r="30"/>` };
+    }
+    if (ex.what === 'low') {
+      if (ex.level === 3 && rnd() < 0.6) { // a piece has fallen out: a hole with corners, not a bullet hole
+        const near = ex.cracks.filter((c) => c.kind === 'radial').map((c) => c.points.find((p) => dist(p, ex.centre) > 20) ?? c.points.at(-1));
+        out += `<path class="hole" d="${line(near.slice(0, 5))}L${ex.centre.map(f).join(' ')}Z"/>`;
+      }
+      out += `<path class="crush" d="${blob(rnd, ex.centre, 9, 13, 0.45)}"/>`;
+    }
+    if (ex.what === 'high') {
+      const shift = { left: 7, right: -7 }[ex.angle] ?? 0;
+      out += ex.lost ? `<path class="hole" d="${blob(rnd, ex.centre, 27, 12, 0.22)}"/>`
+        : `<path class="crater" d="${blob(rnd, [ex.centre[0] + shift, ex.centre[1]], 21, 22, 0.1)}"/><ellipse class="hole" cx="${f(ex.centre[0])}" cy="${f(ex.centre[1])}" rx="${shift ? 11 : 8}" ry="8"/>`;
+    }
+    return { art: out, marks: '' };
+  }
+
+  // ---------- the edge of a crack, seen from the side ----------
+  const EW = 720, EH = 250, T0 = 45, T1 = 205; // the glass is between T0 and T1
+  const sides = (ex, name) => `<text class="side" x="0" y="30">${name(ex.top)}</text><text class="side" x="0" y="${EH - 12}">${name(Exercise.other[ex.top])}</text>`;
+  function ribs(rnd, y0, y1, run, faint, symmetric) { // y0: the side where the crack started
+    let dark = '', light = '';
+    for (let x = -160; x < EW + 160; x += rnd.between(17, 30)) {
+      const reach = rnd.between(120, 150), points = [];
+      for (let k = 0; k <= 24; k++) {
+        const a = (k / 24) * 1.52;
+        points.push(symmetric ? [x - run * 55 * (k / 12 - 1) ** 2, y0 + (y1 - y0) * (k / 24)] : [x - run * reach * (1 - Math.cos(a)), y0 + (y1 - y0) * Math.sin(a)]);
+      }
+      const o = f(rnd.between(0.75, 1) * (1 - faint));
+      dark += `<path class="rib" style="opacity:${o}" d="${line(points)}"/>`;
+      light += `<path class="ribLight" style="opacity:${o}" d="${line(points)}" transform="translate(${-run * 2.5} 0)"/>`;
+    }
+    return light + dark;
+  }
+  function hackle(rnd, y, into) { // short straight lines on the side where the crack arrived last
+    let d = '';
+    for (let x = rnd.between(10, 40); x < EW; x += rnd.between(5, 16)) if (rnd() < 0.75) d += line([[x, y], [x + rnd.between(-1.5, 1.5), y + into * rnd.between(7, 17)]]);
+    return `<path class="hackle" d="${d}"/>`;
+  }
+  function edge(ex, name, done) {
+    const rnd = random(ex.seed), up = ex.start === ex.top, y = (a, b) => (up ? [a, b] : [b, a]);
+    let art = '';
+    if (ex.glass === 'tempered') {
+      art = ribs(rnd, T0, T1, ex.run, ex.faint, true);
+      let dots = '';
+      for (let i = 0; i < 420; i++) { const x = rnd.between(0, EW), z = (T0 + T1) / 2 + rnd.between(-14, 14) * rnd(); dots += `M${f(x)} ${f(z)}h${f(rnd.between(1, 5))}`; }
+      art += `<path class="hackle" d="${dots}"/>`;
+    } else if (ex.glass === 'laminated') {
+      const m = (T0 + T1) / 2;
+      art = ribs(rnd, ...y(T0, m - 7), ex.run, ex.faint) + ribs(rnd, ...y(m + 7, T1), ex.run, ex.faint);
+      art = `<g clip-path="url(#ply1)">${art}</g><g clip-path="url(#ply2)">${art}</g><rect class="foil" x="0" y="${m - 7}" width="${EW}" height="14"/>`;
+    } else {
+      art = ribs(rnd, ...y(T0, T1), ex.run, ex.faint);
+      if (ex.hackle) art += hackle(rnd, up ? T1 : T0, up ? -1 : 1);
+    }
+    const m = (T0 + T1) / 2;
+    let sign = '';
+    if (done && ex.why === 'rule') {
+      const a = up ? T0 : T1, v = up ? 1 : -1, ft = ex.force === ex.top;
+      sign = `<path class="corner" d="M344 ${a}v${v * 16}h16v${-v * 16}"/><g class="force"><path d="M560 ${ft ? 4 : EH - 4}V${ft ? T0 - 8 : T1 + 8}"/><path d="M551 ${ft ? T0 - 18 : T1 + 18}L560 ${ft ? T0 - 5 : T1 + 5}L569 ${ft ? T0 - 18 : T1 + 18}"/><text x="575" y="${ft ? 30 : EH - 12}">${name('force')}</text></g>`;
+    }
+    return `<defs><clipPath id="band"><rect x="0" y="${T0}" width="${EW}" height="${T1 - T0}"/></clipPath><clipPath id="ply1"><rect x="0" y="${T0}" width="${EW}" height="${m - 7 - T0}"/></clipPath><clipPath id="ply2"><rect x="0" y="${m + 7}" width="${EW}" height="${T1 - m - 7}"/></clipPath></defs>
+      <rect class="edge" x="0" y="${T0}" width="${EW}" height="${T1 - T0}"/><g clip-path="url(#band)">${art}</g><path class="rim" d="M0 ${T0}H${EW}M0 ${T1}H${EW}"/>${sides(ex, name)}${sign}`;
+  }
+
+  // ---------- a cut through the hole ----------
+  function section(ex, name, done) {
+    const rnd = random(ex.seed), entry = ex.force === ex.top, a = entry ? T0 : T1, b = entry ? T1 : T0, mid = EW / 2, v = entry ? 1 : -1;
+    const jag = (from, to, n, rough) => Array.from({ length: n + 1 }, (_, i) => [from[0] + ((to[0] - from[0]) * i) / n + (i % n ? rnd.between(-rough, rough) : 0), from[1] + ((to[1] - from[1]) * i) / n]);
+    let left, right;
+    if (ex.lost) { left = jag([mid - 115, T0], [mid - 108, T1], 7, 13); right = jag([mid + 110, T0], [mid + 117, T1], 7, 13); }
+    else {
+      const [l, r] = { left: [22, 128], straight: [66, 66], right: [128, 22] }[ex.angle ?? 'straight'].map((n) => n + rnd.between(-6, 6));
+      const flank = (x, out) => Array.from({ length: 11 }, (_, i) => { const u = i / 10; return [x + out * (0.55 * u + 0.45 * u * u) + (i % 10 ? rnd.between(-1.6, 1.6) : 0), a + (b - a) * u]; });
+      left = flank(mid - 17, -l); right = flank(mid + 17, r);
+      if (!entry) { left.reverse(); right.reverse(); }
+    }
+    const glass = (points, x) => `<path class="cut" d="${line([[x, T0], ...points, [x, T1]])}Z"/><path class="rim" d="M${x} ${T0}H${f(points[0][0])}M${x} ${T1}H${f(points.at(-1)[0])}"/><path class="flank" d="${line(points)}"/>`;
+    let sign = '';
+    if (done && !ex.lost) {
+      const lean = { left: 62, straight: 0, right: -62 }[ex.angle ?? 'straight'];
+      const p = [mid - lean, entry ? 2 : EH - 2], q = [mid + lean, entry ? EH - 2 : 2], t = Math.atan2(q[1] - p[1], q[0] - p[0]), tip = (s) => [q[0] - 14 * Math.cos(t + s), q[1] - 14 * Math.sin(t + s)];
+      sign = `<g class="force"><path d="${line([p, q])}"/><path d="${line([tip(0.5), q, tip(-0.5)])}"/></g>`;
+    }
+    return `${glass(left, 0)}${glass(right, EW)}${sides(ex, name)}${sign}`;
+  }
+  return { W, H, EW, EH, pane, edge, section };
+})();
+if (typeof module !== 'undefined') globalThis.Draw = Draw;
+</script>
+<script>
+'use strict';
+globalThis.TEXT = {
+  nl: {
+    app: 'Glasbreuk Oefenen', modeS: 'Volgorde', modeE: 'Breukrand', modeC: 'Oorzaak', level: 'Niveau', level_1: '1', level_2: '2', level_3: '3',
+    code: 'Code', openCode: 'Open', badCode: 'Deze code bestaat niet. Een code ziet eruit als S2-4821.', next: 'Volgende', check: 'Nakijken',
+    loupe: 'Loep', paneLabel: 'De gebroken ruit. Beweeg de loep met de muis, je vinger of de pijltjestoetsen.', edgeLabel: 'Het breukvlak van opzij', sectionLabel: 'Doorsnede van het gat',
+    pane_S: 'Ruit met {n} inslagen', pane_E: 'Plaats van de breukrand', pane_C: 'De ruit, door het glas heen gezien', edgeTitle: 'Het breukvlak van opzij', sectionTitle: 'Doorsnede door het gat', force: 'kracht',
+    out: 'Buitenkant', in: 'Binnenkant', side1: 'Kant 1', side2: 'Kant 2', unknown: 'Niet te bepalen',
+    askOrder: 'Welke inslag was eerder?', orderHow: 'Een latere breuk stopt bij een breuk die er al was. Beoordeel elk paar.', first: '{x} eerst', pair: '{x} en {y}',
+    scoreS: '{n} van {total} paren goed', show: 'Toon in de ruit', shown: 'In de ruit te zien',
+    whyStops: 'Breuken van {y} stoppen op {n} plaatsen tegen een breuk van {x}. {x} was er dus eerder.',
+    whyVia: '{x} en {y} raken elkaar niet, maar {x} was eerder dan {z} en {z} eerder dan {y}.',
+    whyNone: 'Er is geen plek waar een breuk van de een stopt bij een breuk van de ander, ook niet via een derde inslag.',
+    whyNone2: 'Er is geen plek waar een breuk van de een stopt bij een breuk van de ander.',
+    whyJog: 'Loopt een breuk aan de andere kant een stukje opzij verder? Dan is hij toch gestopt. De breuk die recht doorloopt is de oudste.',
+    askKind: 'Welke soort breuk is de rode rand?', k_radial: 'Radiaal', k_concentric: 'Concentrisch',
+    kindWhy_radial: 'Radiaal: de breuk loopt vanaf de inslag naar buiten.', kindWhy_concentric: 'Concentrisch: de breuk loopt om de inslag heen, van de ene radiale breuk naar de andere.',
+    askForce: 'Van welke kant kwam de kracht?', facts: 'Gegevens', glass_plain: 'Niet-gehard vlakglas', glass_tempered: 'Gehard glas', glass_laminated: 'Gelaagd glas',
+    fact_normal: 'Grote ruit, ligging van het stuk bekend', fact_small: 'Klein ruitje dat strak in de sponning zat', fact_loose: 'Los stuk, niet vastgelegd welke kant buiten was',
+    right: 'Goed.', wrongWas: 'Het juiste antwoord is: {a}.',
+    whySide_radial: 'De ribbellijnen staan haaks op de {start}. Daar begon de breuk. Een radiale breuk begint aan de kant tegenover de kracht, dus de kracht kwam van de {force}.',
+    whySide_concentric: 'De ribbellijnen staan haaks op de {start}. Daar begon de breuk. Een concentrische breuk begint aan de kant van de kracht, dus de kracht kwam van de {force}.',
+    whyHackle: 'De korte rechte streepjes aan de andere kant zijn hackle. Die tellen niet mee voor deze regel.',
+    whySide_tempered: 'Bij gehard glas zegt het lijnenpatroon niets over de kant van de kracht.', whySide_laminated: 'Bij gelaagd glas is de regel van de ribbellijnen niet betrouwbaar.',
+    whySide_small: 'Bij een klein ruitje dat strak in de sponning zit, is de regel niet betrouwbaar.', whySide_far: 'Deze rand ligt ver van de inslag. De regel geldt voor de radiale breuken vlak bij de inslag.',
+    whySide_loose: 'De lijnen wijzen wel een kant van het glas aan, maar niemand weet welke kant buiten was.',
+    lowOut: 'buitenkant', lowIn: 'binnenkant',
+    askCause: 'Waardoor is de ruit gebroken?', w_high: 'Snel projectiel', w_low: 'Langzame inslag', w_heat: 'Hitte',
+    whyCause_high: 'Rond de inslag zit een krater. Zo’n kegel ontstaat bij een snel projectiel.', whyCause_lost: 'Uit het midden is glas verdwenen, met korte radiale breuken eromheen. Dat past het best bij een snel projectiel; de krater zelf ontbreekt.', whyCause_low: 'Er zijn radiale en concentrische breuken en een plek met vergruisd glas, maar er is geen krater.',
+    whyCause_heat: 'De breuken zijn gebogen, slingeren vanaf de rand en hebben geen inslagpunt.',
+    askSideCause: 'Van welke kant kwam de kracht of de hitte?', causeHint_high: 'Gebruik de doorsnede.', causeHint_lost: 'Gebruik de doorsnede. De splinters rond het gat zijn niet teruggevonden.', causeHint_low: 'Je hebt alleen dit beeld van de ruit, geen breukvlak.', causeHint_heat: 'Je hebt alleen dit beeld van de ruit.',
+    whyEntry: 'Het gat is het wijdst aan de kant waar het projectiel eruit ging. Het kwam dus van de {force}.',
+    whyEntry_lost: 'Zonder de splinters rond het gat is de kegel niet te zien. De kant is met deze doorsnede niet te bepalen.', whyEntry_low: 'Aan dit beeld zie je dat niet. Je hebt het breukvlak van een radiale breuk vlak bij de inslag nodig.',
+    whyEntry_heat: 'Aan breukranden is niet te zien welke kant verhit werd.',
+    askAngle: 'Uit welke richting kwam het projectiel in de doorsnede?', a_left: 'Van links', a_straight: 'Recht', a_right: 'Van rechts',
+    whyAngle_straight: 'De kegel is links en rechts even wijd.', whyAngle_left: 'De kegel is links kort en rechts lang. Hij is kort aan de kant waar het projectiel vandaan kwam.', whyAngle_right: 'De kegel is rechts kort en links lang. Hij is kort aan de kant waar het projectiel vandaan kwam.',
+    resultsTitle: 'Je resultaten op dit apparaat', noResults: 'Nog geen antwoorden.', ofTotal: '{n} van {total} goed', clear: 'Resultaten wissen',
+    r_order: 'Volgorde van twee inslagen', r_orderNone: 'Volgorde: herkend dat het niet kan', r_kind: 'Radiaal of concentrisch', r_side: 'Kant van de kracht aan de breukrand', r_sideNone: 'Breukrand: herkend dat het niet kan', r_cause: 'Oorzaak', r_entry: 'Kant van de kracht of hitte', r_angle: 'Richting van het projectiel',
+    rulesTitle: 'De regels',
+    rules: ['Een latere breuk stopt bij een breuk die er al is. Raken de breuken elkaar niet, dan is de volgorde niet te bepalen.', 'Radiale breuken beginnen aan de kant tegenover de kracht. Vlak bij de inslag staan de ribbellijnen (Wallnerlijnen) daar haaks op het glasoppervlak. In het Engels heet dit de 4R- of 3R-regel.', 'Concentrische breuken beginnen aan de kant van de kracht. Daar staan de lijnen haaks op de kant van de kracht.', 'De regel werkt niet goed bij gehard glas, gelaagd glas en kleine ruitjes die strak in de sponning zitten.', 'Een snel projectiel maakt een kegelvormig gat, met de wijde kant waar het eruit gaat. Schiet het schuin, dan is de kegel kort aan de kant waar het vandaan komt.', 'Een hittebreuk is gebogen en glad en heeft geen inslagpunt. Welke kant verhit werd, is niet aan de breukranden te zien.'],
+    limits: ['Alle ruiten zijn door het programma getekend. Het is geen natuurkundige simulatie en er zit geen echt zaakmateriaal in.', 'Echte ruiten zijn rommeliger. In een zaak kijk je naar het glas zelf, met een microscoop en meer dan één rand.', 'Hoe vaak "niet te bepalen" hier voorkomt, is een eigen keuze en zegt niets over echte zaken.', 'Niet beoordeeld door een glasdeskundige.'],
+    sourcesTitle: 'Bronnen',
+    sources: [['SWGMAT: Glass Fractures (2004), voor volgorde, de 4R-regel, kegel en hitte', 'https://www.nist.gov/document/glassfracturespdf'], ['FBI: Fractography of Brittle Materials, GEO-510-06 (2025), voor beginkant, schuin schot, verspringende breuken en beperkingen', 'https://fbilabqsd.fbi.gov/file-repository/trace-evidence/geo-510-06-fractography-of-brittle-materials.pdf'], ['NFI: Vakbijlage Forensisch Glasonderzoek (2026), voor de Nederlandse termen', 'https://www.forensischinstituut.nl/sites/default/files/bijlage/2026-03/Vakbijlage-Glasonderzoek_v2-mrt2026.pdf'], ['Mahidol University: Glass Evidence (2020), collegedia’s, voor de lijnen op concentrische breuken', 'https://physics.sc.mahidol.ac.th/downloads/scpy451_2563/glass%20evidence_63.pdf']],
+    networkSealed: 'Alles gebeurt op je eigen apparaat; ook je resultaten blijven daar.',
+  },
+  en: {
+    app: 'Glass Fracture Practice', modeS: 'Sequence', modeE: 'Crack edge', modeC: 'Cause', level: 'Level', level_1: '1', level_2: '2', level_3: '3',
+    code: 'Code', openCode: 'Open', badCode: 'This code does not exist. A code looks like S2-4821.', next: 'Next', check: 'Check',
+    loupe: 'Loupe', paneLabel: 'The broken pane. Move the loupe with the mouse, your finger or the arrow keys.', edgeLabel: 'The crack surface from the side', sectionLabel: 'Cross-section of the hole',
+    pane_S: 'Pane with {n} impacts', pane_E: 'Where the crack edge is', pane_C: 'The pane, seen through the glass', edgeTitle: 'The crack surface from the side', sectionTitle: 'Cut through the hole', force: 'force',
+    out: 'Outside', in: 'Inside', side1: 'Side 1', side2: 'Side 2', unknown: 'Cannot be told',
+    askOrder: 'Which impact came first?', orderHow: 'A later crack stops at a crack that was already there. Judge every pair.', first: '{x} first', pair: '{x} and {y}',
+    scoreS: '{n} of {total} pairs right', show: 'Show in the pane', shown: 'Shown in the pane',
+    whyStops: 'Cracks from {y} stop in {n} places against a crack from {x}. So {x} was there first.',
+    whyVia: '{x} and {y} do not touch, but {x} came before {z} and {z} came before {y}.',
+    whyNone: 'There is no place where a crack from one stops at a crack from the other, not through a third impact either.',
+    whyNone2: 'There is no place where a crack from one stops at a crack from the other.',
+    whyJog: 'Does a crack go on at the other side, a little displaced? Then it did stop. The crack that runs straight through is the oldest.',
+    askKind: 'What kind of crack is the red edge?', k_radial: 'Radial', k_concentric: 'Concentric',
+    kindWhy_radial: 'Radial: the crack runs outward from the impact.', kindWhy_concentric: 'Concentric: the crack runs around the impact, from one radial crack to the next.',
+    askForce: 'From which side did the force come?', facts: 'Facts', glass_plain: 'Untempered flat glass', glass_tempered: 'Tempered glass', glass_laminated: 'Laminated glass',
+    fact_normal: 'Large pane, position of the piece known', fact_small: 'Small pane held tightly in its frame', fact_loose: 'Loose piece, not recorded which side was outside',
+    right: 'Right.', wrongWas: 'The right answer is: {a}.',
+    whySide_radial: 'The rib marks are at right angles to the {start}. The crack started there. A radial crack starts on the side opposite the force, so the force came from the {force}.',
+    whySide_concentric: 'The rib marks are at right angles to the {start}. The crack started there. A concentric crack starts on the side of the force, so the force came from the {force}.',
+    whyHackle: 'The short straight lines on the other side are hackle. They do not count for this rule.',
+    whySide_tempered: 'In tempered glass the line pattern says nothing about the side of the force.', whySide_laminated: 'In laminated glass the rib mark rule is not reliable.',
+    whySide_small: 'For a small pane held tightly in its frame the rule is not reliable.', whySide_far: 'This edge is far from the impact. The rule is for the radial cracks close to the impact.',
+    whySide_loose: 'The lines do point to one side of the glass, but nobody knows which side was outside.',
+    lowOut: 'outside', lowIn: 'inside',
+    askCause: 'What broke the pane?', w_high: 'Fast projectile', w_low: 'Slow impact', w_heat: 'Heat',
+    whyCause_high: 'There is a crater around the impact. A fast projectile makes such a cone.', whyCause_lost: 'Glass is missing from the middle, with short radial cracks around it. That fits a fast projectile best; the crater itself is gone.', whyCause_low: 'There are radial and concentric cracks and a spot of crushed glass, but no crater.',
+    whyCause_heat: 'The cracks are curved, wander in from the edge and have no point of impact.',
+    askSideCause: 'From which side did the force or heat come?', causeHint_high: 'Use the cross-section.', causeHint_lost: 'Use the cross-section. The splinters around the hole were not recovered.', causeHint_low: 'You only have this view of the pane, not a crack surface.', causeHint_heat: 'You only have this view of the pane.',
+    whyEntry: 'The hole is widest on the side where the projectile left. So it came from the {force}.',
+    whyEntry_lost: 'Without the splinters around the hole, the cone cannot be seen. This cross-section does not tell the side.', whyEntry_low: 'This view does not show it. You need the surface of a radial crack close to the impact.',
+    whyEntry_heat: 'Crack edges do not show which side was heated.',
+    askAngle: 'From which direction did the projectile come in the cross-section?', a_left: 'From the left', a_straight: 'Straight', a_right: 'From the right',
+    whyAngle_straight: 'The cone is equally wide on the left and right.', whyAngle_left: 'The cone is short on the left and long on the right. It is short on the side the projectile came from.', whyAngle_right: 'The cone is short on the right and long on the left. It is short on the side the projectile came from.',
+    resultsTitle: 'Your results on this device', noResults: 'No answers yet.', ofTotal: '{n} of {total} right', clear: 'Delete results',
+    r_order: 'Sequence of two impacts', r_orderNone: 'Sequence: saw that it cannot be told', r_kind: 'Radial or concentric', r_side: 'Side of the force from the crack edge', r_sideNone: 'Crack edge: saw that it cannot be told', r_cause: 'Cause', r_entry: 'Side of the force or heat', r_angle: 'Direction of the projectile',
+    rulesTitle: 'The rules',
+    rules: ['A later crack stops at a crack that is already there. If the cracks do not meet, the sequence cannot be told.', 'Radial cracks start on the side opposite the force. Close to the impact, the rib marks (Wallner lines) are at right angles to the glass surface there. This is called the 4R or 3R rule.', 'Concentric cracks start on the side of the force. Their lines are at right angles to the side of the force.', 'The rule does not work well for tempered glass, laminated glass and small panes held tightly in a frame.', 'A fast projectile makes a cone-shaped hole that is widest where it leaves. If it comes in at an angle, the cone is short on the side it came from.', 'A heat crack is curved and smooth and has no point of impact. The edges do not show which side was heated.'],
+    limits: ['All panes are drawn by the program. It is not a physical simulation and contains no real case material.', 'Real panes are messier. In a case you look at the glass itself, with a microscope and at more than one edge.', 'How often "cannot be told" comes up here is our own choice and says nothing about real cases.', 'Not reviewed by a glass expert.'],
+    sourcesTitle: 'Sources',
+    sources: [['SWGMAT: Glass Fractures (2004), for sequence, the 4R rule, cone and heat', 'https://www.nist.gov/document/glassfracturespdf'], ['FBI: Fractography of Brittle Materials, GEO-510-06 (2025), for starting side, angled shots, displaced cracks and limits', 'https://fbilabqsd.fbi.gov/file-repository/trace-evidence/geo-510-06-fractography-of-brittle-materials.pdf'], ['NFI: Vakbijlage Forensisch Glasonderzoek (2026), for the Dutch terms', 'https://www.forensischinstituut.nl/sites/default/files/bijlage/2026-03/Vakbijlage-Glasonderzoek_v2-mrt2026.pdf'], ['Mahidol University: Glass Evidence (2020), lecture slides, for the lines on concentric cracks', 'https://physics.sc.mahidol.ac.th/downloads/scpy451_2563/glass%20evidence_63.pdf']],
+    networkSealed: 'Everything happens on your own device; your results stay there too.',
+  },
+};
+</script>
+<script>
+'use strict';
+// The screen. kit.js supplies $, el, t, num, recall, remember and start.
+const OWN = 'ABCD';
+let mode = recall('mode', 'S'), level = recall('level', 1), ex = null, answer = null, message = null;
+let glass = null; // where the loupe is, in units of the pane
+
+function open(code) {
+  ({ mode, level } = Exercise.parse(code));
+  remember('mode', mode); remember('level', level);
+  ex = Exercise.build(code);
+  answer = mode === 'S' ? { pairs: ex.pairs.map(() => null), done: false, seen: 0 } : {};
+  message = null; glass = null;
+  render();
+}
+const fresh = () => open(Exercise.newCode(mode, level));
+function record(what, right) {
+  const all = recall('results', {}), r = (all[what] ??= [0, 0]);
+  r[0]++; if (right) r[1]++;
+  remember('results', all);
+}
+
+// ---------- the loupe ----------
+const useLoupe = () => recall('loupe', true);
+function moveLoupe(p) {
+  glass = p && useLoupe() ? { x: Math.max(0, Math.min(Draw.W, p.x)), y: Math.max(0, Math.min(Draw.H, p.y)), up: p.up } : null;
+  const g = $('pane').querySelector('.loupe');
+  if (!g) return;
+  g.style.display = glass ? '' : 'none';
+  if (!glass) return;
+  const scale = Draw.W / $('pane').clientWidth, r = 84 * scale, zoom = Math.max(2.6, 3 * scale); // the same size on every screen
+  const cx = glass.x, cy = glass.up ? glass.y - r - 24 * scale : glass.y;
+  for (const c of g.querySelectorAll('circle')) { c.setAttribute('cx', cx); c.setAttribute('cy', cy); c.setAttribute('r', r); }
+  g.querySelector('use').setAttribute('transform', `translate(${cx - glass.x * zoom} ${cy - glass.y * zoom}) scale(${zoom})`);
+}
+function pointed(e) {
+  const p = new DOMPoint(e.clientX, e.clientY).matrixTransform($('pane').getScreenCTM().inverse());
+  moveLoupe({ x: p.x, y: p.y, up: e.pointerType === 'touch' });
+}
+$('pane').onpointermove = pointed;
+$('pane').onpointerdown = pointed;
+$('pane').onpointerleave = () => moveLoupe(null);
+$('pane').onblur = () => moveLoupe(null);
+$('pane').onkeydown = (e) => {
+  const step = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
+  if (e.key === 'Escape') moveLoupe(null);
+  if (!step) return;
+  e.preventDefault();
+  const from = glass ?? { x: Draw.W / 2, y: Draw.H / 2 }, far = e.shiftKey ? 40 : 10;
+  moveLoupe({ x: from.x + step[0] * far, y: from.y + step[1] * far });
+};
+$('loupe').onchange = () => { remember('loupe', $('loupe').checked); moveLoupe(null); };
+
+// ---------- the questions ----------
+const cell = (...kids) => el('div', { className: 'cell' }, ...kids.flat().filter(Boolean));
+const say = (text, className = '') => el('p', { className }, text);
+const button = (text, onclick, props = {}) => el('button', { type: 'button', onclick, ...props }, text);
+const low = (side) => t(side === 'out' ? 'lowOut' : 'lowIn');
+// Buttons of which one is right; after answering they show which.
+function choices(label, list, given, right, pick) {
+  const done = given !== undefined;
+  return el('div', { className: 'answers', role: 'group', ariaLabel: label }, ...list.map(([k, text]) => button(text, () => pick(k), { disabled: done, className: !done ? '' : k === right ? 'right' : k === given ? 'wrong' : '' })));
+}
+// One question with its answer buttons and, afterwards, the explanation.
+function question(key, title, list, right, what, why, before) {
+  const given = answer[key];
+  return cell(el('h2', {}, title), before,
+    choices(title, list, given, right, (k) => { answer[key] = k; record(typeof what === 'function' ? what() : what, k === right); render(); }),
+    given !== undefined && [say(given === right ? t('right') : t('wrongWas', { a: list.find(([k]) => k === right)[1] }), given === right ? 'good' : 'bad'), ...why.filter(Boolean).map((x) => say(x))]);
+}
+const sideList = () => [['out', t('out')], ['in', t('in')], ['unknown', t('unknown')]];
+
+function formS() {
+  const { pairs, done } = answer;
+  const rows = ex.pairs.map((p, i) => {
+    const [x, y] = [OWN[p.a], OWN[p.b]], list = [['a', t('first', { x })], ['b', t('first', { x: y })], ['none', t('unknown')]], name = t('pair', { x, y });
+    const group = el('div', { className: 'answers', role: 'group', ariaLabel: name }, ...list.map(([k, text]) => {
+      const b = button(text, () => { pairs[i] = k; render(); }, { disabled: done, className: !done ? '' : k === p.answer ? 'right' : k === pairs[i] ? 'wrong' : '' });
+      if (!done) b.setAttribute('aria-pressed', pairs[i] === k);
+      return b;
+    }));
+    if (!done) return el('div', { className: 'pair' }, el('h3', {}, name), group);
+    const [first, second] = p.answer === 'b' ? [y, x] : [x, y];
+    const why = p.answer === 'none' ? t(ex.n > 2 ? 'whyNone' : 'whyNone2') : p.stops.length ? t('whyStops', { x: first, y: second, n: p.stops.length }) : t('whyVia', { x: first, y: second, z: OWN[p.via] });
+    const show = button(t(answer.seen === i ? 'shown' : 'show'), () => { answer.seen = i; render(); }, { className: 'show' });
+    show.setAttribute('aria-pressed', answer.seen === i);
+    return el('div', { className: 'pair' }, el('h3', {}, name), group, say(why), show);
+  });
+  const n = ex.pairs.filter((p, i) => p.answer === pairs[i]).length;
+  const check = button(t('check'), () => {
+    answer.done = true;
+    answer.seen = Math.max(0, ex.pairs.findIndex((p) => p.stops.length)); // start with a pair where there is something to see
+    ex.pairs.forEach((p, i) => record(p.answer === 'none' ? 'orderNone' : 'order', p.answer === pairs[i]));
+    render();
+  }, { className: 'act', disabled: pairs.includes(null) });
+  const box = cell(el('h2', {}, t('askOrder')), done ? say(t('scoreS', { n: num(n), total: num(ex.pairs.length) }), n === ex.pairs.length ? 'good' : 'bad') : say(t('orderHow'), 'dim'),
+    el('div', { className: 'pairs' }, ...rows), !done && check, done && ex.jogs > 0 && say(t('whyJog')));
+  box.classList.add('wide');
+  return [box];
+}
+function formE() {
+  const facts = el('ul', { className: 'facts' }, el('li', {}, t('glass_' + ex.glass)), el('li', {}, t(ex.why === 'small' ? 'fact_small' : ex.why === 'loose' ? 'fact_loose' : 'fact_normal')));
+  const out = [cell(el('h2', {}, t('facts')), facts)];
+  if (ex.kind) out.push(question('kind', t('askKind'), ['radial', 'concentric'].map((k) => [k, t('k_' + k)]), ex.kind, 'kind', [t('kindWhy_' + ex.kind)]));
+  if (!ex.kind || answer.kind) {
+    const why = ex.why === 'rule' ? [t('whySide_' + ex.kind, { start: low(ex.start), force: low(ex.force) }), ex.hackle && t('whyHackle')] : [t('whySide_' + ex.why)];
+    out.push(question('side', t('askForce'), sideList(), ex.answer, ex.answer === 'unknown' ? 'sideNone' : 'side', why));
+  }
+  return out;
+}
+function formC() {
+  const kind = ex.lost ? 'lost' : ex.what;
+  const out = [question('what', t('askCause'), ['high', 'low', 'heat'].map((k) => [k, t('w_' + k)]), ex.what, 'cause', [t('whyCause_' + kind)])];
+  if (answer.what) out.push(question('side', t('askSideCause'), sideList(), ex.side, 'entry', [ex.side === 'unknown' ? t('whyEntry_' + kind) : t('whyEntry', { force: low(ex.force) })], say(t('causeHint_' + kind), 'dim')));
+  if (answer.side && ex.angle) out.push(question('angle', t('askAngle'), ['left', 'straight', 'right'].map((k) => [k, t('a_' + k)]), ex.angle, 'angle', [t('whyAngle_' + ex.angle)]));
+  return out;
+}
+
+// ---------- drawing ----------
+const sideName = (s) => (s === 'force' ? t('force') : ex.why === 'loose' ? t(s === ex.top ? 'side1' : 'side2') : t(s));
+function drawPane() {
+  const { art, marks } = Draw.pane(ex, mode === 'S' && answer.done ? ex.pairs[answer.seen] : null, innerWidth < 600 ? 1.7 : 1);
+  $('pane').innerHTML = `<g id="art"><rect class="glass" width="${Draw.W}" height="${Draw.H}"/>${art}</g>${marks}
+    <g class="loupe" style="display:none"><clipPath id="lens"><circle/></clipPath><circle class="glass"/><g clip-path="url(#lens)"><use href="#art"/></g><circle class="ring"/></g>`;
+  moveLoupe(glass);
+}
+function drawSide() {
+  const edge = mode === 'E', section = mode === 'C' && answer.what && ex.what === 'high';
+  $('sideBox').hidden = !edge && !section;
+  $('window').classList.toggle('two', !!(edge || section));
+  if (!edge && !section) return $('sideView').replaceChildren();
+  $('sideName').textContent = t(edge ? 'edgeTitle' : 'sectionTitle');
+  $('sideView').ariaLabel = t(edge ? 'edgeLabel' : 'sectionLabel');
+  $('sideView').innerHTML = edge ? Draw.edge(ex, sideName, !!answer.side) : Draw.section(ex, sideName, !!answer.side && (!ex.angle || !!answer.angle));
+}
+
+function renderResults() {
+  const all = recall('results', {}), rows = ['order', 'orderNone', 'kind', 'side', 'sideNone', 'cause', 'entry', 'angle'].filter((k) => all[k]);
+  $('results').replaceChildren(...(rows.length ? rows.map((k) => el('tr', {}, el('th', { scope: 'row' }, t('r_' + k)), el('td', {}, t('ofTotal', { n: num(all[k][1]), total: num(all[k][0]) })))) : [el('tr', {}, el('td', {}, t('noResults')))]));
+  $('clear').hidden = !rows.length;
+  showProgress($('results'), rows.map((k) => [...bothNames('r_' + k), all[k][1], all[k][0]]));
+}
+function render() {
+  document.querySelectorAll('#modes button').forEach((b) => b.setAttribute('aria-current', b.dataset.mode === mode));
+  document.querySelectorAll('#levels input').forEach((i) => { i.checked = Number(i.value) === level; });
+  for (const k of ['rules', 'sources']) $(k).replaceChildren(...TEXT[lang][k].map((x) => el('li', {}, ...(Array.isArray(x) ? [el('a', { href: x[1], target: '_blank', rel: 'noreferrer' }, x[0])] : [x]))));
+  $('loupe').checked = useLoupe();
+  $('status').textContent = message ? t(message) : '';
+  renderResults();
+  if (!ex) return;
+  $('code').value = ex.code;
+  $('paneName').textContent = t('pane_' + mode, { n: ex.n });
+  $('pane').ariaLabel = t('paneLabel');
+  drawPane();
+  drawSide();
+  const held = document.activeElement?.closest('#task') && [...$('task').querySelectorAll('button')].indexOf(document.activeElement);
+  $('task').replaceChildren(...{ S: formS, E: formE, C: formC }[mode]());
+  if (typeof held === 'number' && held >= 0) { // the form is built again after every answer: keep the keyboard where it was
+    const list = [...$('task').querySelectorAll('button')];
+    (list.slice(held).find((b) => !b.disabled) ?? $('next')).focus({ preventScroll: true });
+  }
+}
+
+document.querySelectorAll('#modes button').forEach((b) => { b.onclick = () => { if (b.dataset.mode !== mode) open(Exercise.newCode(b.dataset.mode, level)); }; });
+document.querySelectorAll('#levels input').forEach((i) => { i.onchange = () => open(Exercise.newCode(mode, Number(i.value))); });
+$('codeForm').onsubmit = (e) => {
+  e.preventDefault();
+  const c = Exercise.parse($('code').value);
+  if (c) open(c.code); else { message = 'badCode'; $('status').textContent = t(message); }
+};
+$('next').onclick = () => { fresh(); if ($('window').getBoundingClientRect().top < 0) $('window').scrollIntoView(); };
+start();
+$('clear').onclick = () => { remember('results', {}); render(); };
+fresh();
+</script>
+</body>
+</html>
+<!-- familjen-LICENSE.txt
+Copyright 2021 The Familjen Grotesk Project Authors (https://github.com/Familjen-Sthlm/Familjen-Grotesk)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+-->
